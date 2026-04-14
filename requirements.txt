@@ -1,0 +1,17 @@
+# Content Studio — Python 依赖
+# 安装方式: pip install -r requirements.txt
+
+# WeWrite 内容创作模块
+markdown>=3.5
+beautifulsoup4>=4.12
+cssutils>=2.9
+requests>=2.31
+pyyaml>=6.0
+Pygments>=2.15
+Pillow>=10.0
+
+# 外部系统依赖（需单独安装并加入 PATH）:
+# - ffmpeg: 视频处理模块使用（去水印、字幕烧录、格式转换）
+#   Windows: https://ffmpeg.org/download.html
+#   macOS:   brew install ffmpeg
+#   Linux:   sudo apt install ffmpeg
